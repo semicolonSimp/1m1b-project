@@ -247,7 +247,7 @@ Future versions of the project can include:
 ## 📁 Project Structure
 
 ```text
-Student-Dropout-Prediction/
+SDG 4 — Quality Education/
 │── student_dropout.csv
 │── dropout_prediction.ipynb
 ├── README.md
@@ -261,7 +261,7 @@ Student-Dropout-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone <>
+git clone https://github.com/semicolonSimp/1m1b-project.git
 cd Student-Dropout-Prediction
 ```
 
@@ -315,7 +315,7 @@ ipykernel
 
 ## 🔗 Project Links
 
-**GitHub Repository:** `<ADD YOUR GITHUB URL HERE>`
+**GitHub Repository:** https://github.com/semicolonSimp/1m1b-project/tree/main/SDG%204%20%E2%80%94%20Quality%20Education
 
 **Made by Roshan Jain**
 B.Tech — Artificial Intelligence & Data Science

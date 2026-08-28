@@ -293,7 +293,11 @@ Future versions of NovaGen can include:
 ## 📁 Project Structure
 
 ```text
-
+SDG 3 — Good Health and Well-being/
+│── novagen_dataset.csv
+│── novagen.ipynb
+├── README.md
+├── requirements.txt
 ```
 
 ---
@@ -303,7 +307,7 @@ Future versions of NovaGen can include:
 ### 1. Clone the repository
 
 ```bash
-git clone <>
+git clone https://github.com/semicolonSimp/1m1b-project.git
 cd NovaGen
 ```
 
@@ -359,7 +363,12 @@ seaborn
 
 ## 🔗 Project Links
 
-**GitHub Repository:** `<>`
+**GitHub Repository:** https://github.com/semicolonSimp/1m1b-project/tree/main/SDG%203%20%E2%80%94%20Good%20Health%20and%20Well-being
+
+**Made by Roshan Jain**
+B.Tech — Artificial Intelligence & Data Science
+2nd Year Student
+
 
 ---
 
